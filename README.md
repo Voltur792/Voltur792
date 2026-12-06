@@ -44,11 +44,11 @@
 
 **Открытых заявок: 2.**
 
-Ниже — открытые заявки и всё, что обновлялось за 30 дней. Раздел ведёт автоматический процесс профиля: данные на 06.12.2026 11:19 UTC.
+Ниже — открытые заявки и всё, что обновлялось за 30 дней. Раздел ведёт автоматический процесс профиля: данные на 06.12.2026 19:23 UTC.
 
 | Репозиторий | Заявка | Автор | Создана | Обновлено | Ответов | Статус |
 | --- | --- | --- | --- | --- | --- | --- |
-| astra-music | [«Музыка Astra» подключение яндекс музыки](https://github.com/Voltur792/astra-music/issues/7) | KAMUSHEK123 | 2026-12-06 | 2026-12-06 | 0 | 🔴 открыта |
+| astra-music | [«Музыка Astra» подключение яндекс музыки](https://github.com/Voltur792/astra-music/issues/7) | KAMUSHEK123 | 2026-12-06 | 2026-12-06 | 1 | 🔴 открыта |
 | browser-control | [нет доступа к астре](https://github.com/Voltur792/browser-control/issues/1) | YouCool1 | 2026-12-05 | 2026-12-05 | 1 | 🔴 открыта |
 | astra-music | [Doesn't let me play anything(player stuck)](https://github.com/Voltur792/astra-music/issues/6) | seantonge2003-cloud | 2026-11-13 | 2026-11-14 | 2 | ✅ закрыта |
 | astra-music | [Тормозит ввод при включенной музыке](https://github.com/Voltur792/astra-music/issues/5) | Denka88 | 2026-11-10 | 2026-11-10 | 1 | ✅ закрыта |
