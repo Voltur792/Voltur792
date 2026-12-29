@@ -44,11 +44,12 @@
 
 **Открытых заявок: 1.**
 
-Ниже — открытые заявки и всё, что обновлялось за 30 дней. Раздел ведёт автоматический процесс профиля: данные на 29.12.2026 03:00 UTC.
+Ниже — открытые заявки и всё, что обновлялось за 30 дней. Раздел ведёт автоматический процесс профиля: данные на 29.12.2026 11:11 UTC.
 
 | Репозиторий | Заявка | Автор | Создана | Обновлено | Ответов | Статус |
 | --- | --- | --- | --- | --- | --- | --- |
-| browser-control | [Плагин не запускается при версии питона 3.15.3](https://github.com/Voltur792/browser-control/issues/2) | SecurKord | 2026-12-28 | 2026-12-28 | 1 | 🔴 открыта |
+| astra-music | [Горячие клавиши](https://github.com/Voltur792/astra-music/issues/9) | Darkness2078 | 2026-12-29 | 2026-12-29 | 0 | 🔴 открыта |
+| browser-control | [Плагин не запускается при версии питона 3.15.3](https://github.com/Voltur792/browser-control/issues/2) | SecurKord | 2026-12-28 | 2026-12-29 | 1 | ✅ закрыта |
 | astra-music | [Spotify Premium — не работает воспроизведение через Astra Music](https://github.com/Voltur792/astra-music/issues/8) | chezick17 | 2026-12-24 | 2026-12-28 | 12 | ✅ закрыта |
 | browser-control | [нет доступа к астре](https://github.com/Voltur792/browser-control/issues/1) | YouCool1 | 2026-12-05 | 2026-12-28 | 1 | ✅ закрыта |
 | astra-music | [«Музыка Astra» подключение яндекс музыки](https://github.com/Voltur792/astra-music/issues/7) | KAMUSHEK123 | 2026-12-06 | 2026-12-13 | 1 | ✅ закрыта |
