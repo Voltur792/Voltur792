@@ -42,15 +42,15 @@
 <!-- BEGIN AUTO:ISSUES -->
 ## Заявки и вопросы
 
-**Открытых заявок: 3.**
+**Открытых заявок: 2.**
 
-Ниже — открытые заявки и всё, что обновлялось за 30 дней. Раздел ведёт автоматический процесс профиля: данные на 31.12.2026 16:56 UTC.
+Ниже — открытые заявки и всё, что обновлялось за 30 дней. Раздел ведёт автоматический процесс профиля: данные на 01.01.2027 11:14 UTC.
 
 | Репозиторий | Заявка | Автор | Создана | Обновлено | Ответов | Статус |
 | --- | --- | --- | --- | --- | --- | --- |
-| astra-music | [Не сохраняются настройки](https://github.com/Voltur792/astra-music/issues/10) | cutiau | 2026-12-31 | 2026-12-31 | 1 | 🔴 открыта |
+| astra-music | [Не сохраняются настройки](https://github.com/Voltur792/astra-music/issues/10) | cutiau | 2026-12-31 | 2027-01-01 | 2 | 🔴 открыта |
 | astra-music | [Горячие клавиши](https://github.com/Voltur792/astra-music/issues/9) | Darkness2078 | 2026-12-29 | 2026-12-31 | 1 | 🔴 открыта |
-| browser-control | [гпт астра](https://github.com/Voltur792/browser-control/issues/3) | tolko2106-dev | 2026-12-29 | 2026-12-29 | 0 | 🔴 открыта |
+| browser-control | [гпт астра](https://github.com/Voltur792/browser-control/issues/3) | tolko2106-dev | 2026-12-29 | 2027-01-01 | 1 | ✅ закрыта |
 | browser-control | [Плагин не запускается при версии питона 3.15.3](https://github.com/Voltur792/browser-control/issues/2) | SecurKord | 2026-12-28 | 2026-12-29 | 1 | ✅ закрыта |
 | astra-music | [Spotify Premium — не работает воспроизведение через Astra Music](https://github.com/Voltur792/astra-music/issues/8) | chezick17 | 2026-12-24 | 2026-12-28 | 12 | ✅ закрыта |
 | browser-control | [нет доступа к астре](https://github.com/Voltur792/browser-control/issues/1) | YouCool1 | 2026-12-05 | 2026-12-28 | 1 | ✅ закрыта |
